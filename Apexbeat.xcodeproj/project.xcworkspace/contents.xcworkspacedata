@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "self:">
+   </FileRef>
+   <Group
+      location = "group:ApexbeatTests"
+      name = "ApexbeatTests">
+      <FileRef
+         location = "group:ApexbeatTests.swift">
+      </FileRef>
+      <FileRef
+         location = "group:DeleteAccountViewModelTests.swift">
+      </FileRef>
+      <FileRef
+         location = "group:SubscriptionStoreTests.swift">
+      </FileRef>
+   </Group>
+</Workspace>

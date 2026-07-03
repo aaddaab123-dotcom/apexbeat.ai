@@ -1,0 +1,75 @@
+{
+  "identifier" : "B6E0E6F7-4F8E-4C2F-9F0E-APEXBEAT0001",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_applicationInternalID" : "",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21500001",
+      "localizations" : [
+        {
+          "description" : "Apexbeat subscriptions",
+          "displayName" : "apexbeat-locale-pg",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "apexbeat-locale-pg",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "30000001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Apexbeat Lite Plan",
+              "displayName" : "Apexbeat Lite Plan",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "APXBTLITE",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Apexbeat Lite Plan",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "9.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "30000002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Apexbeat Pro Plan",
+              "displayName" : "Apexbeat Pro Plan",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "APXBTPRO",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Apexbeat Pro Plan",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
